@@ -6,8 +6,6 @@
   <br>and scripts for turntable.fm</br>
 </p>
 
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/fluteds/turntable-styles/graphs/commit-activity) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com) [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
-
 ## What is this?
 
 This repo contains community made styles such as themes and additional addons for turntable.fm. 
