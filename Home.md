@@ -45,7 +45,7 @@ Submitting can be as easy as opening a pull request or submitting an issue with 
 
 #### Method Two
 
-- [Open an issue](https://github.com/fluteds/ttScripts/issues/)
+- [Open an issue](https://github.com/fluteds/tttools/issues/)
 - Link the source of your theme/addon
 - Paste the theme/addon code in `Code Blocks`
 
@@ -56,13 +56,13 @@ For keeping your fork up to date I reccommend using [wei/pull](https://github.co
 - Go to <img src="https://prod.download/pull-18h-svg" valign="bottom"/> [Pull app](https://github.com/apps/pull)
 - Select `Install`
 - Select `Only select repositories`
-- Open the drop-down list selection and select `ttScripts`
+- Open the drop-down list selection and select `ttTools`
 - Click `Install`
 - Finish installation
 
 For checking installation and manually updating your fork
 
-- Go to `https://pull.git.ci/check/${owner}/ttScripts` Replace `${owner}` with your GitHub username
+- Go to `https://pull.git.ci/check/${owner}/tttools` Replace `${owner}` with your GitHub username
 - Check the status message, if it says `Success` you're all set up and the fork will now sync
 
 Note: remove [pull.yml](/.github/pull.yml) if you want to manually sync with `Pull App` and the url mentioned above. The app is set to merge changes not hardreset so you don't need to worry about the app resetting your changes.
@@ -83,10 +83,10 @@ When submitting a theme, you must put a CSS or Javascript meta comment before th
 @description  Description of Theme
 @namespace    https://github.com/fluteds
 @author       Your Name
-@homepageURL  https://github.com/fluteds/ttScripts
-@supportURL   https://github.com/fluteds/ttScripts/issues/
+@homepageURL  https://github.com/fluteds/tttools
+@supportURL   https://github.com/fluteds/tttools/issues/
 @match        https://turntable.fm/*
-@updateURL    https://raw.githubusercontent.com/fluteds/ttscripts/link-to-your-theme
+@updateURL    https://raw.githubusercontent.com/fluteds/tttools/link-to-your-theme
 ==/UserStyle== */
 
 /* Your CSS styling */
@@ -107,7 +107,7 @@ body::before {
 // @description  Description of Addon
 // @author       Your name
 // @match        https://turntable.fm/*
-// @updateURL    https://raw.githubusercontent.com/fluteds/ttscripts/link-to-addon
+// @updateURL    https://raw.githubusercontent.com/fluteds/tttools/link-to-addon
 // @grant        none
 // ==/UserScript==
 
