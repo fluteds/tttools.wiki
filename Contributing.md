@@ -1,6 +1,6 @@
 Since this repo is open sourced and community driven. Pull requests and issues are highly reccommended!
 
-### How to Submit Themes
+## How to Submit Themes
 
 Submitting can be as easy as opening a pull request or submitting an issue with the correct template. So far there are two methods for submitting.
 
