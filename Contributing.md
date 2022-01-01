@@ -1,5 +1,3 @@
-# Contributing
-
 Since this repo is open sourced and community driven. Pull requests and issues are highly reccommended!
 
 ### How to Submit Themes
