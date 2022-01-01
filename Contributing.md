@@ -4,13 +4,13 @@ Since this repo is open sourced and community driven. Pull requests and issues a
 
 Submitting can be as easy as opening a pull request or submitting an issue with the correct template. So far there are two methods for submitting.
 
-#### Method One
+### Method One
 
 - Fork the repo
 - Add your theme/addon files
 - Open a [pull request](http://makeapullrequest.com)
 
-#### Method Two
+### Method Two
 
 - [Open an issue](https://github.com/fluteds/tttools/issues/)
 - Link the source of your theme/addon
