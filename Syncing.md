@@ -1,5 +1,3 @@
-# Syncing
-
 For keeping your fork up to date I reccommend using [wei/pull](https://github.com/wei/pull). The app can manually and automatically update your forks if you're not used to or can't do `git` command lines.
 
 - Go to <img src="https://prod.download/pull-18h-svg" valign="bottom"/> [Pull app](https://github.com/apps/pull)
