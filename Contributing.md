@@ -20,7 +20,8 @@ Submitting can be as easy as opening a pull request or submitting an issue with 
 
 When submitting a theme, you must put a CSS or Javascript meta comment before the code stating who made the theme and include update urls. This is needed for users who decide to use Stylus and Tampermonkey.
 
-**CSS Meta for Stylus**
+###CSS Meta for Stylus
+
 <br>Note: Save your file as `.user.css`
 
 ```css
@@ -42,7 +43,8 @@ body::before {
 }
 ```
 
-**Javascript Meta for Tampermonkey**
+### Javascript Meta for Tampermonkey
+
 <br>For submitting a Javascript addon use the following code block.
 <br>Note: Save your file as `.user.js`
 
