@@ -22,7 +22,7 @@ When submitting a theme, you must put a CSS or Javascript meta comment before th
 
 ### CSS Meta for Stylus
 
-<br>Note: Save your file as `.user.css`
+Note: Save your file as `.user.css`
 
 ```css
 /* ==UserStyle==
@@ -45,7 +45,7 @@ body::before {
 
 ### Javascript Meta for Tampermonkey
 
-<br>For submitting a Javascript addon use the following code block.
+For submitting a Javascript addon use the following code block.
 <br>Note: Save your file as `.user.js`
 
 ```js
