@@ -1,4 +1,4 @@
-Since this repo is open sourced and community driven. Pull requests and issues are highly reccommended!
+Since this repo is open sourced and community driven. Pull requests and issues are highly recommended.
 
 ## How to Submit Themes
 
@@ -20,7 +20,7 @@ Submitting can be as easy as opening a pull request or submitting an issue with 
 
 When submitting a theme, you must put a CSS or Javascript meta comment before the code stating who made the theme and include update urls. This is needed for users who decide to use Stylus and Tampermonkey.
 
-###CSS Meta for Stylus
+### CSS Meta for Stylus
 
 <br>Note: Save your file as `.user.css`
 
