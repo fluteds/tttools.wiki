@@ -34,6 +34,7 @@ Note: Save your file as `.user.css`
 @homepageURL  https://github.com/fluteds/tttools
 @supportURL   https://github.com/fluteds/tttools/issues/
 @match        https://turntable.fm/*
+@match        https://deepcut.fm/*
 @updateURL    https://raw.githubusercontent.com/fluteds/tttools/link-to-your-theme
 ==/UserStyle== */
 
