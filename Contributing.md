@@ -57,6 +57,7 @@ For submitting a Javascript addon use the following code block.
 // @description  Description of Addon
 // @author       Your name
 // @match        https://turntable.fm/*
+// @match        https://deepcut.fm/*
 // @updateURL    https://raw.githubusercontent.com/fluteds/tttools/link-to-addon
 // @grant        none
 // ==/UserScript==
